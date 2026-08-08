@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Feliz Dia dos Pais ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #111827, #374151);
+            color: white;
+            text-align: center;
+        }
+
+        .card {
+            width: 85%;
+            max-width: 450px;
+            padding: 35px 25px;
+            border-radius: 25px;
+            background: rgba(255, 255, 255, 0.12);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        .emoji {
+            font-size: 60px;
+        }
+
+        h1 {
+            font-size: 35px;
+            margin: 15px 0;
+        }
+
+        h2 {
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 14px 25px;
+            border: none;
+            border-radius: 30px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        #mensagem {
+            display: none;
+            margin-top: 25px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="emoji">👨‍👦❤️</div>
+
+        <h1>Feliz Dia dos Pais!</h1>
+
+        <h2>Para o meu pai, Renan</h2>
+
+        <p>
+            Pai, quero te desejar um Feliz Dia dos Pais!
+            Obrigado por tudo que você faz por mim,
+            por todos os ensinamentos, conselhos e momentos
+            que compartilhamos.
+        </p>
+
+        <p>
+            Tenho muito orgulho de ter você como meu pai.
+            Que Deus continue te abençoando e cuidando de você
+            todos os dias.
+        </p>
+
+        <button onclick="mostrarMensagem()">
+            ❤️ Clique aqui ❤️
+        </button>
+
+        <div id="mensagem">
+            Te amo, pai! ❤️<br>
+            Feliz Dia dos Pais, Renan! 👑
+        </div>
+
+    </div>
+
+    <script>
+        function mostrarMensagem() {
+            document.getElementById("mensagem").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
